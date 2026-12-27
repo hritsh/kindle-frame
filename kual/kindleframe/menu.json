@@ -1,0 +1,10 @@
+{
+    "items": [
+        {
+            "name": "Kindle Frame",
+            "priority": 0,
+            "action": "/mnt/us/extensions/kindleframe/run.sh",
+            "refresh": true
+        }
+    ]
+}

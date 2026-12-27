@@ -1,0 +1,7 @@
+# build artifacts
+*.o
+/kindleframe
+kual/kindleframe/bin/kindleframe
+
+# macOS
+.DS_Store
